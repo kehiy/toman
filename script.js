@@ -103,6 +103,7 @@
       tabs.forEach((t) => {
         const selected = t.getAttribute("data-tab-btn") === key;
         t.setAttribute("aria-selected", String(selected));
+        t.setAttribute("tabindex", selected ? "0" : "-1");
       });
       panels.forEach((p) => {
         const match = p.getAttribute("data-tab-panel") === key;

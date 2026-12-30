@@ -8,7 +8,7 @@
 
 ## 1. Intent & Why
 
-Iran's everyday currency unit is the **Toman** (تومان), equal to **1/10 of the Iranian Rial (IRR)** and commonly referenced in software and commerce as **IRT**. Despite daily use across Iranian fintech, e-commerce, POS systems, and invoices, there is no widely adopted, dedicated geometric currency symbol comparable to `$`, `€`, or `﷼`.
+Iran's everyday currency unit is the **Toman** (تومان), equal to **10 Iranian Rials (1 IRT = 10 IRR)** (dropping one zero from IRR) and commonly referenced in software and commerce as **IRT**. Despite daily use across Iranian fintech, e-commerce, POS systems, and invoices, there is no widely adopted, dedicated geometric currency symbol comparable to `$`, `€`, or `﷼`.
 
 This project turns the author's geometric sketch of the word **تومان** into an open-source, production-ready monochrome symbol system—implemented cleanly in **Figma** (via the browser) with usage guidelines and UI examples, and published via a **bilingual (Persian RTL + English LTR), SEO-optimized landing page** aimed at **Persian and Iranian designers and developers**.
 
