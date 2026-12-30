@@ -6,8 +6,8 @@
 
 An open-source, monochrome geometric symbol for the **Iranian Toman** (`1 Toman = 10 IRR`, commonly denoted as **IRT**), designed for Persian and international designers and developers.
 
-- **Landing Page (FA):** https://kehiy.github.io/toman/
-- **Landing Page (EN):** https://kehiy.github.io/toman/en/
+- **Landing Page (FA):** https://toman.kehiy.net/
+- **Landing Page (EN):** https://toman.kehiy.net/en/
 - **Figma File:** https://www.figma.com/design/TPxtIjLdkNApg1wFB7HgHt/Toman-Currency-Symbol--IRT-?node-id=0-1
 
 ## Assets
