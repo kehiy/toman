@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>نماد ارز تومان (IRT) — راهنمای استفاده، فایل SVG و فیگما</title>
-  <meta name="description" content="نماد هندسی و تک‌رنگ ارز تومان (۱ تومان برابر ۱۰ ریال ایران و کد IRT) برای طراحان و توسعه‌دهندگان فارسی‌زبان؛ دانلود SVG، راهنمای ساختار، نمونه‌های رابط کاربری و فایل فیگما با مجوز MIT.">
-  <meta name="keywords" content="نماد تومان, آیکون تومان, لوگوی تومان, نماد ارز تومان, تومان SVG, IRT symbol, Toman currency symbol">
+  <title>نماد ارز تومان (IRT)، نماد کوتاه «ت» و نماد بیت‌کوین «بیت» — SVG، CSS و فیگما</title>
+  <meta name="description" content="نماد هندسی و تک‌رنگ ارز تومان (۱ تومان برابر ۱۰ ریال ایران و کد IRT)، نسخه کوتاه «ت» و نماد بیت‌کوین «بیت»؛ استفاده مستقیم در HTML و CSS از toman.kehiy.net، دانلود SVG و فایل فیگما با مجوز MIT.">
+  <meta name="keywords" content="نماد تومان, نماد کوتاه تومان, نماد ت تومان, نماد بیت کوین, نماد بیت, تومان CSS, تومان SVG, IRT symbol, Toman currency symbol, Bit symbol">
   <meta name="author" content="Kayhan Sepanta">
   <meta name="theme-color" content="#0A0A0A">
 
@@ -20,15 +20,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="نماد ارز تومان (IRT) — راهنمای استاندارد، SVG و فیگما">
-  <meta property="og:description" content="نماد برداری استاندارد و تک‌رنگ برای تومان (۱ تومان = ۱۰ ریال · IRT) آماده استفاده در وب، موبایل و فیگما.">
+  <meta property="og:title" content="نماد ارز تومان (IRT)، نسخه کوتاه «ت» و نماد «بیت» — SVG و CSS">
+  <meta property="og:description" content="خانواده نمادهای برداری و تک‌رنگ تومان، ت و بیت (بیت‌کوین) با لینک مستقیم CSS و SVG.">
   <meta property="og:url" content="https://toman.kehiy.net/">
   <meta property="og:image" content="https://toman.kehiy.net/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="نماد ارز تومان (IRT) — SVG و راهنمای استفاده">
-  <meta name="twitter:description" content="نماد تک‌رنگ و متن‌باز ارز تومان (IRT) برای طراحان و برنامه‌نویسان ایرانی.">
+  <meta name="twitter:title" content="نماد ارز تومان (IRT)، نسخه کوتاه «ت» و «بیت»">
+  <meta name="twitter:description" content="نمادهای تک‌رنگ تومان، ت کوتاه و بیت‌کوین با امکان اتصال مستقیم CSS/HTML و دانلود SVG.">
   <meta name="twitter:image" content="https://toman.kehiy.net/assets/og-image.png">
 
   <link rel="stylesheet" href="styles.css">
@@ -38,9 +38,9 @@
     "@graph": [
       {
         "@type": "CreativeWork",
-        "name": "نماد ارز تومان (IRT)",
-        "alternateName": "Toman Currency Symbol",
-        "description": "نماد برداری هندسی و تک‌رنگ برای واحد پول تومان ایران (۱ تومان برابر ۱۰ ریال ایران، IRT) همراه با راهنمای ساختار و فایل فیگما.",
+        "name": "نماد ارز تومان (IRT)، نسخه کوتاه «ت» و نماد «بیت»",
+        "alternateName": "Toman & Bit Currency Symbols",
+        "description": "مجموعه نمادهای برداری هندسی و تک‌رنگ برای واحد پول تومان ایران (۱ تومان برابر ۱۰ ریال ایران، IRT)، نسخه کوتاه «ت» و نماد بیت‌کوین «بیت» با امکان استفاده مستقیم در HTML و CSS.",
         "inLanguage": "fa",
         "license": "https://opensource.org/licenses/MIT",
         "author": {
@@ -62,18 +62,18 @@
           },
           {
             "@type": "Question",
-            "name": "چگونه از نماد تومان در CSS و HTML استفاده کنیم؟",
+            "name": "چگونه نمادهای تومان، ت کوتاه و بیت را مستقیماً از سایت در HTML/CSS بخوانیم؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "فایل toman.svg با ویژگی fill=\"currentColor\" طراحی شده است؛ کافی است با کلاس .toman-icon اندازه آن را برابر با 1em بگذارید تا هم‌تراز با متن و در حالت روشن و تیره به‌صورت خودکار تغییر رنگ دهد."
+              "text": "کافی است لینک https://toman.kehiy.net/toman.css را در صفحه خود قرار دهید و از کلاس‌های toman-icon، toman-short و bit-symbol استفاده کنید؛ یا اسکریپت https://toman.kehiy.net/embed.js را برای تگ‌های toman-symbol و bit-symbol اضافه کنید."
             }
           },
           {
             "@type": "Question",
-            "name": "آیا استفاده تجاری و رایگان از این نماد مجاز است؟",
+            "name": "آیا استفاده تجاری و رایگان از این نمادها مجاز است؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "بله، این نماد تحت مجوز آزاد MIT منتشر شده و استفاده از آن در پروژه‌های شخصی، تجاری، فین‌تک و فروشگاهی کاملاً رایگان است."
+              "text": "بله، تمام نمادها تحت مجوز آزاد MIT منتشر شده‌اند و استفاده از آن‌ها در پروژه‌های شخصی، تجاری، فین‌تک و فروشگاهی کاملاً رایگان است."
             }
           }
         ]
@@ -84,6 +84,8 @@
 </head>
 <body>
   <script type="text/plain" id="toman-svg-source"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Toman currency symbol"><path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/></svg></script>
+  <script type="text/plain" id="toman-short-svg-source"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Toman short currency symbol"><path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M50.15 40.38 67.4 36.24 61.47 51.85 44.22 55.99Z M74.3 34.59 91.55 30.45 85.62 46.05 68.37 50.19Z M18.33 75.62 118.0 51.7 109.67 73.63 10.0 97.55Z"/></svg></script>
+  <script type="text/plain" id="bit-svg-source"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Bit (Bitcoin) currency symbol"><path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M47.58 32.97 90.77 23.62 84.29 37.42 41.1 46.77Z M20.18 63.78 118.0 42.6 107.82 64.26 10.0 85.44Z M43.83 90.68 66.78 85.71 60.34 99.41 37.39 104.38Z M72.1 84.47 87.28 81.18 80.8 94.98 65.62 98.27Z"/></svg></script>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -96,10 +98,11 @@
         <span>نماد تومان</span>
       </a>
       <nav class="nav-links" aria-label="ناوبری اصلی">
+        <a href="#family">نمادها</a>
         <a href="#playground">پیش‌نمایش</a>
-        <a href="#guide">راهنمای ساختار</a>
+        <a href="#guide">ساختار</a>
         <a href="#examples">نمونه‌ها</a>
-        <a href="#usage">کد و دانلود</a>
+        <a href="#usage">نصب مستقیم و کد</a>
         <a href="#faq">پرسش‌ها</a>
       </nav>
       <div class="header-actions">
@@ -114,18 +117,18 @@
       <div class="container hero-grid">
         <div>
           <div class="hero-badge">استاندارد متن‌باز · 1 IRT = 10 IRR</div>
-          <h1>نماد هندسی و تک‌رنگ ارز تومان</h1>
+          <h1>نماد هندسی ارز تومان، نسخه کوتاه «ت» و «بیت»</h1>
           <p class="hero-lead">
-            یک نشان برداری دقیق برگرفته از خط و فرم واژه «تومان»، بهینه‌شده برای خوانایی در اندازه‌های کوچک رابط کاربری، فروشگاه‌های آنلاین، کیف‌پول‌های مالی و سیستم‌های حسابداری.
+            مجموعه نشان‌های برداری تک‌رنگ برای ارز تومان (کامل «تومان» و نسخه جمع‌وجور «ت») همراه با نماد فارسی «بیت» برای بیت‌کوین — آماده استفاده مستقیم از طریق CSS/HTML یا دانلود SVG.
           </p>
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary" data-copy-svg data-copied-label="SVG کپی شد!">کپی SVG</button>
+            <button type="button" class="btn btn-primary" data-copy-svg="full" data-copied-label="SVG کپی شد!">کپی SVG تومان</button>
             <a class="btn btn-secondary" href="assets/toman-symbol-pack.zip" download>دانلود پکیج کامل (ZIP)</a>
             <a class="btn btn-ghost" href="https://www.figma.com/design/TPxtIjLdkNApg1wFB7HgHt/Toman-Currency-Symbol--IRT-?node-id=0-1" target="_blank" rel="noopener">مشاهده در Figma</a>
           </div>
           <div class="hero-meta">
             <span><strong>واحد:</strong> ۱ تومان = ۱۰ ریال</span>
-            <span><strong>رنگ:</strong> سیاه و سفید خالص</span>
+            <span><strong>نمادها:</strong> تومان · ت · بیت</span>
             <span><strong>مجوز:</strong> MIT (رایگان و آزاد)</span>
           </div>
         </div>
@@ -149,19 +152,90 @@
       </div>
     </section>
 
+    <section id="family" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">خانواده نمادها</span>
+          <h2>سه نشان هم‌سبک برای قیمت، جدول و رمزارز</h2>
+          <p>هر سه نماد با شیب و برش‌های مورب هماهنگ طراحی شده‌اند تا در کنار هم یکدست دیده شوند.</p>
+        </div>
+
+        <div class="family-grid">
+          <article class="family-card">
+            <div>
+              <h3>تومان کامل (Full)</h3>
+              <p>مناسب هدرها، کارت‌های مالی، فاکتورها و اندازه‌های ۲۴px به بالا.</p>
+            </div>
+            <div class="family-stage">
+              <img src="assets/toman-black.svg" width="88" height="88" alt="نماد کامل تومان">
+              <div class="family-scales">
+                <img src="assets/toman-black.svg" width="24" height="24" alt="">
+                <img src="assets/toman-black.svg" width="16" height="16" alt="">
+              </div>
+            </div>
+            <div class="family-actions">
+              <button type="button" class="btn btn-primary" data-copy-svg="full" data-copied-label="کپی شد!">کپی SVG</button>
+              <a class="btn btn-secondary" href="assets/toman.svg" download>toman.svg</a>
+            </div>
+          </article>
+
+          <article class="family-card">
+            <div>
+              <h3>تومان کوتاه — «ت» (Short)</h3>
+              <p>نسخه جمع‌وجور و خوانا در اندازه‌های ۱۲–۱۶px کنار قیمت‌های فروشگاهی و جداول.</p>
+            </div>
+            <div class="family-stage">
+              <img src="assets/toman-short-black.svg" width="88" height="88" alt="نماد کوتاه ت برای تومان">
+              <div class="family-scales">
+                <img src="assets/toman-short-black.svg" width="24" height="24" alt="">
+                <img src="assets/toman-short-black.svg" width="16" height="16" alt="">
+              </div>
+            </div>
+            <div class="family-actions">
+              <button type="button" class="btn btn-primary" data-copy-svg="short" data-copied-label="کپی شد!">کپی SVG</button>
+              <a class="btn btn-secondary" href="assets/toman-short.svg" download>toman-short.svg</a>
+            </div>
+          </article>
+
+          <article class="family-card">
+            <div>
+              <h3>بیت — «بیت» (Bitcoin)</h3>
+              <p>نماد فارسی بیت‌کوین (BTC) در همان زبان هندسی برای کیف‌پول‌ها و صرافی‌های رمزارز.</p>
+            </div>
+            <div class="family-stage">
+              <img src="assets/bit-black.svg" width="88" height="88" alt="نماد بیت برای بیت‌کوین">
+              <div class="family-scales">
+                <img src="assets/bit-black.svg" width="24" height="24" alt="">
+                <img src="assets/bit-black.svg" width="16" height="16" alt="">
+              </div>
+            </div>
+            <div class="family-actions">
+              <button type="button" class="btn btn-primary" data-copy-svg="bit" data-copied-label="کپی شد!">کپی SVG</button>
+              <a class="btn btn-secondary" href="assets/bit.svg" download>bit.svg</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="playground" class="section">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">آزمایش زنده</span>
-          <h2>بررسی خوانایی در اندازه و تم‌های مختلف</h2>
-          <p>تغییر رنگ پس‌زمینه، ابعاد نماد و مقدار عددی برای ارزیابی هم‌ترازی با فونت وزیرمتن.</p>
+          <h2>بررسی خوانایی در اندازه، نماد و تم‌های مختلف</h2>
+          <p>بین نماد کامل، «ت» کوتاه و «بیت» جابه‌جا شوید و خوانایی را روی پس‌زمینه روشن و تیره ببینید.</p>
         </div>
 
         <div class="playground">
           <div class="playground-controls">
             <div class="control-group">
-              <button type="button" class="btn btn-primary" data-theme-toggle="light" aria-pressed="true">حالت روشن</button>
-              <button type="button" class="btn btn-ghost" data-theme-toggle="dark" aria-pressed="false">حالت تیره</button>
+              <button type="button" class="btn btn-primary" data-symbol-select="full" aria-pressed="true">تومان</button>
+              <button type="button" class="btn btn-ghost" data-symbol-select="short" aria-pressed="false">ت (کوتاه)</button>
+              <button type="button" class="btn btn-ghost" data-symbol-select="bit" aria-pressed="false">بیت (BTC)</button>
+            </div>
+            <div class="control-group">
+              <button type="button" class="btn btn-primary" data-theme-toggle="light" aria-pressed="true">روشن</button>
+              <button type="button" class="btn btn-ghost" data-theme-toggle="dark" aria-pressed="false">تیره</button>
             </div>
             <div class="control-group">
               <label for="size-range-fa">اندازه:</label>
@@ -169,14 +243,14 @@
               <span class="size-readout" data-size-output>64px</span>
             </div>
             <div class="control-group">
-              <label for="price-input-fa">مبلغ نمونه:</label>
+              <label for="price-input-fa">مبلغ:</label>
               <input id="price-input-fa" type="text" value="۲۵۰,۰۰۰" placeholder="۲۵۰,۰۰۰" data-price-input>
             </div>
           </div>
 
           <div class="playground-stage" data-playground-stage data-surface="light">
             <div class="playground-box">
-              <svg class="preview-glyph" viewBox="0 0 128 128" fill="none" role="img" aria-label="پیش‌نمایش اندازه نماد تومان">
+              <svg class="preview-glyph" viewBox="0 0 128 128" fill="none" role="img" aria-label="پیش‌نمایش اندازه نماد">
                 <path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/>
               </svg>
             </div>
@@ -193,10 +267,10 @@
 
           <div class="size-strip" aria-label="مقیاس‌های استاندارد آیکون">
             <div class="size-item"><img src="assets/toman-black.svg" width="16" height="16" alt=""><span>16px</span></div>
-            <div class="size-item"><img src="assets/toman-black.svg" width="24" height="24" alt=""><span>24px</span></div>
-            <div class="size-item"><img src="assets/toman-black.svg" width="32" height="32" alt=""><span>32px</span></div>
-            <div class="size-item"><img src="assets/toman-black.svg" width="48" height="48" alt=""><span>48px</span></div>
-            <div class="size-item"><img src="assets/toman-black.svg" width="72" height="72" alt=""><span>72px</span></div>
+            <div class="size-item"><img src="assets/toman-short-black.svg" width="20" height="20" alt=""><span>20px ت</span></div>
+            <div class="size-item"><img src="assets/bit-black.svg" width="24" height="24" alt=""><span>24px بیت</span></div>
+            <div class="size-item"><img src="assets/toman-black.svg" width="40" height="40" alt=""><span>40px</span></div>
+            <div class="size-item"><img src="assets/toman-short-black.svg" width="56" height="56" alt=""><span>56px</span></div>
           </div>
         </div>
       </div>
@@ -230,11 +304,11 @@
 
           <div class="card">
             <h3>مشخصات فنی و پالت تک‌رنگ</h3>
-            <p>این نماد صرفاً برای استفاده تک‌رنگ با کنتراست بالا طراحی شده تا در کنار اعداد و تایپوگرافی هر برند به‌خوبی بنشیند.</p>
+            <p>هر سه نشان صرفاً برای استفاده تک‌رنگ با کنتراست بالا طراحی شده‌اند تا در کنار اعداد و تایپوگرافی هر برند به‌خوبی بنشینند.</p>
             <ul class="spec-list">
               <li><strong>رابطه ارزی</strong><span dir="ltr">1 IRT = 10 IRR</span></li>
-              <li><strong>زاویه خطوط مایل</strong><span dir="ltr">13.5° (m = -0.24)</span></li>
-              <li><strong>حداقل اندازه دیجیتال</strong><span dir="ltr">14px height</span></li>
+              <li><strong>زاویه خطوط مایل</strong><span dir="ltr">12.2°–13.5°</span></li>
+              <li><strong>حداقل اندازه دیجیتال</strong><span dir="ltr">12px (ت/بیت) · 14px (تومان)</span></li>
               <li><strong>حداقل اندازه چاپی</strong><span dir="ltr">5mm width</span></li>
               <li><strong>کادر برداری</strong><span dir="ltr">128 × 128 viewBox</span></li>
             </ul>
@@ -283,12 +357,12 @@
         <div class="section-head">
           <span class="eyebrow">نمونه‌های کاربردی</span>
           <h2>نمایش در رابط کاربری واقعی</h2>
-          <p>چهار نمونه کوچک و سیاه‌وسفید برای نمایش رفتار نماد کنار ارقام فارسی و انگلیسی.</p>
+          <p>چهار نمونه سیاه‌وسفید با نماد کامل تومان، نسخه کوتاه «ت» و نماد رمزارزی «بیت».</p>
         </div>
 
         <div class="examples-grid">
           <article class="example-card">
-            <span class="example-label">۰۱ · برچسب قیمت فروشگاهی</span>
+            <span class="example-label">۰۱ · برچسب قیمت فروشگاهی (با نسخه کوتاه «ت»)</span>
             <div class="price-tag-demo">
               <div>
                 <div style="font-weight: 700;">هدفون بی‌سیم استودیو</div>
@@ -296,25 +370,25 @@
               </div>
               <div class="price-amount">
                 <span>۲۵۰,۰۰۰</span>
-                <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="تومان"><path fill-rule="evenodd" clip-rule="evenodd" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/></svg>
+                <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="تومان"><path fill-rule="evenodd" clip-rule="evenodd" d="M50.15 40.38 67.4 36.24 61.47 51.85 44.22 55.99Z M74.3 34.59 91.55 30.45 85.62 46.05 68.37 50.19Z M18.33 75.62 118.0 51.7 109.67 73.63 10.0 97.55Z"/></svg>
               </div>
             </div>
           </article>
 
           <article class="example-card">
-            <span class="example-label">۰۲ · کارت کیف‌پول فین‌تک</span>
+            <span class="example-label">۰۲ · کیف‌پول بیت‌کوین و تومان</span>
             <div class="wallet-card-demo">
               <div class="wallet-top">
-                <span>موجودی قابل برداشت</span>
-                <span>IRT</span>
+                <span>دارایی بیت‌کوین</span>
+                <span>BTC · IRT</span>
               </div>
               <div class="wallet-balance">
-                <span>۱۲,۴۸۰,۰۰۰</span>
-                <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="تومان"><path fill-rule="evenodd" clip-rule="evenodd" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/></svg>
+                <span>0.0425</span>
+                <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="بیت"><path fill-rule="evenodd" clip-rule="evenodd" d="M47.58 32.97 90.77 23.62 84.29 37.42 41.1 46.77Z M20.18 63.78 118.0 42.6 107.82 64.26 10.0 85.44Z M43.83 90.68 66.78 85.71 60.34 99.41 37.39 104.38Z M72.1 84.47 87.28 81.18 80.8 94.98 65.62 98.27Z"/></svg>
               </div>
               <div class="wallet-top">
-                <span>۱ تومان = ۱۰ ریال</span>
-                <span>۱۲۴,۸۰۰,۰۰۰ IRR</span>
+                <span>ارزش معادل</span>
+                <span>≈ ۵۲۰,۰۰۰,۰۰۰ <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="تومان"><path fill-rule="evenodd" clip-rule="evenodd" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/></svg></span>
               </div>
             </div>
           </article>
@@ -340,7 +414,7 @@
           <article class="example-card">
             <span class="example-label">۰۴ · هم‌نشینی درون‌متنی (۱۶px)</span>
             <div class="typo-demo">
-              <p>مبلغ اشتراک ماهانه ۹۹,۰۰۰ <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="تومان"><path fill-rule="evenodd" clip-rule="evenodd" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/></svg> است که از کیف‌پول کسر می‌شود.</p>
+              <p>مبلغ اشتراک ماهانه ۹۹,۰۰۰ <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="تومان"><path fill-rule="evenodd" clip-rule="evenodd" d="M50.15 40.38 67.4 36.24 61.47 51.85 44.22 55.99Z M74.3 34.59 91.55 30.45 85.62 46.05 68.37 50.19Z M18.33 75.62 118.0 51.7 109.67 73.63 10.0 97.55Z"/></svg> است و کارمزد انتقال ۰.۰۰۰۲ <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="بیت"><path fill-rule="evenodd" clip-rule="evenodd" d="M47.58 32.97 90.77 23.62 84.29 37.42 41.1 46.77Z M20.18 63.78 118.0 42.6 107.82 64.26 10.0 85.44Z M43.83 90.68 66.78 85.71 60.34 99.41 37.39 104.38Z M72.1 84.47 87.28 81.18 80.8 94.98 65.62 98.27Z"/></svg> می‌باشد.</p>
               <p dir="ltr" lang="en" style="border-top: 1px solid var(--border); padding-top: 0.75rem;">Paid 250,000 <svg class="toman-icon" viewBox="0 0 128 128" role="img" aria-label="IRT"><path fill-rule="evenodd" clip-rule="evenodd" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/></svg> via instant checkout.</p>
             </div>
           </article>
@@ -351,26 +425,66 @@
     <section id="usage" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">راهنمای توسعه‌دهندگان و طراحان</span>
-          <h2>استفاده در کد و دانلود فایل‌ها</h2>
-          <p>کد SVG درون‌خطی با <code>currentColor</code> رنگ متن را به ارث می‌برد و با یک کلاس CSS ساده کنار اعداد تراز می‌شود.</p>
+          <span class="eyebrow">اتصال مستقیم و کد</span>
+          <h2>خواندن نمادها مستقیماً در HTML و CSS از toman.kehiy.net</h2>
+          <p>بدون نیاز به دانلود دستی، از طریق فایل CSS آماده، اسکریپت تگ اختصاصی یا آدرس مستقیم SVG نمادها را در پروژه خود بارگذاری کنید.</p>
+        </div>
+
+        <div class="cdn-grid">
+          <div class="cdn-card">
+            <strong>۱. استایل CSS آماده (توصیه‌شده)</strong>
+            <p style="margin:0;font-size:0.85rem;color:var(--muted);">همرنگ متن (<code>currentColor</code>) در حالت روشن و تیره، بدون درخواست اضافه.</p>
+            <code dir="ltr">https://toman.kehiy.net/toman.css</code>
+          </div>
+          <div class="cdn-card">
+            <strong>۲. تگ اختصاصی HTML</strong>
+            <p style="margin:0;font-size:0.85rem;color:var(--muted);">استفاده با <code>&lt;toman-short&gt;</code> و <code>&lt;bit-symbol&gt;</code>.</p>
+            <code dir="ltr">https://toman.kehiy.net/embed.js</code>
+          </div>
+          <div class="cdn-card">
+            <strong>۳. آدرس مستقیم SVG</strong>
+            <p style="margin:0;font-size:0.85rem;color:var(--muted);">مناسب تگ <code>&lt;img&gt;</code>، مارک‌داون یا CSS <code>url()</code>.</p>
+            <code dir="ltr">https://toman.kehiy.net/assets/toman-short-black.svg</code>
+          </div>
         </div>
 
         <div class="code-tabs">
           <div class="tab-bar">
             <div class="tab-list" role="tablist" aria-label="نمونه‌کدهای پیاده‌سازی">
-              <button type="button" class="tab-btn" role="tab" id="tab-svg" aria-selected="true" aria-controls="panel-svg" tabindex="0" data-tab-btn="svg">Inline SVG</button>
-              <button type="button" class="tab-btn" role="tab" id="tab-css" aria-selected="false" aria-controls="panel-css" tabindex="-1" data-tab-btn="css">CSS</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-cdn" aria-selected="true" aria-controls="panel-cdn" tabindex="0" data-tab-btn="cdn">CSS (CDN)</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-embed" aria-selected="false" aria-controls="panel-embed" tabindex="-1" data-tab-btn="embed">HTML Tag</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-img" aria-selected="false" aria-controls="panel-img" tabindex="-1" data-tab-btn="img">Direct &lt;img&gt;</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-svg" aria-selected="false" aria-controls="panel-svg" tabindex="-1" data-tab-btn="svg">Inline SVG</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-css" aria-selected="false" aria-controls="panel-css" tabindex="-1" data-tab-btn="css">Local CSS</button>
               <button type="button" class="tab-btn" role="tab" id="tab-react" aria-selected="false" aria-controls="panel-react" tabindex="-1" data-tab-btn="react">React / JSX</button>
-              <button type="button" class="tab-btn" role="tab" id="tab-img" aria-selected="false" aria-controls="panel-img" tabindex="-1" data-tab-btn="img">HTML &lt;img&gt;</button>
             </div>
             <button type="button" class="btn btn-ghost" data-copy-code data-copied-label="کپی شد!">کپی کد</button>
           </div>
 
-          <div class="tab-panel" role="tabpanel" id="panel-svg" aria-labelledby="tab-svg" data-tab-panel="svg"><pre><code>&lt;span class="price"&gt;
+          <div class="tab-panel" role="tabpanel" id="panel-cdn" aria-labelledby="tab-cdn" data-tab-panel="cdn"><pre><code>&lt;!-- 1. Add once inside &lt;head&gt; --&gt;
+&lt;link rel="stylesheet" href="https://toman.kehiy.net/toman.css"&gt;
+
+&lt;!-- 2. Use anywhere; inherits text color &amp; 1em size --&gt;
+&lt;span&gt;۲۵۰,۰۰۰ &lt;i class="toman-icon" aria-label="تومان"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span&gt;۲۵۰,۰۰۰ &lt;i class="toman-short" aria-label="تومان"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span&gt;0.0425 &lt;i class="bit-symbol" aria-label="بیت‌کوین"&gt;&lt;/i&gt;&lt;/span&gt;</code></pre></div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-embed" aria-labelledby="tab-embed" data-tab-panel="embed" hidden><pre><code>&lt;!-- 1. Add once --&gt;
+&lt;script src="https://toman.kehiy.net/embed.js" defer&gt;&lt;/script&gt;
+
+&lt;!-- 2. Custom HTML tags --&gt;
+&lt;span&gt;۲۵۰,۰۰۰ &lt;toman-symbol&gt;&lt;/toman-symbol&gt;&lt;/span&gt;
+&lt;span&gt;۲۵۰,۰۰۰ &lt;toman-short&gt;&lt;/toman-short&gt;&lt;/span&gt;
+&lt;span&gt;0.0425 &lt;bit-symbol&gt;&lt;/bit-symbol&gt;&lt;/span&gt;</code></pre></div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-img" aria-labelledby="tab-img" data-tab-panel="img" hidden><pre><code>&lt;img src="https://toman.kehiy.net/assets/toman-black.svg" width="20" height="20" alt="تومان"&gt;
+&lt;img src="https://toman.kehiy.net/assets/toman-short-black.svg" width="18" height="18" alt="تومان"&gt;
+&lt;img src="https://toman.kehiy.net/assets/bit-black.svg" width="18" height="18" alt="بیت"&gt;</code></pre></div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-svg" aria-labelledby="tab-svg" data-tab-panel="svg" hidden><pre><code>&lt;span class="price"&gt;
   ۲۵۰,۰۰۰
   &lt;svg class="toman-icon" viewBox="0 0 128 128" fill="none" role="img" aria-label="تومان"&gt;
-    &lt;path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"/&gt;
+    &lt;path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M50.15 40.38 67.4 36.24 61.47 51.85 44.22 55.99Z M74.3 34.59 91.55 30.45 85.62 46.05 68.37 50.19Z M18.33 75.62 118.0 51.7 109.67 73.63 10.0 97.55Z"/&gt;
   &lt;/svg&gt;
 &lt;/span&gt;</code></pre></div>
 
@@ -383,21 +497,18 @@
   flex-shrink: 0;
 }</code></pre></div>
 
-          <div class="tab-panel" role="tabpanel" id="panel-react" aria-labelledby="tab-react" data-tab-panel="react" hidden><pre><code>export function TomanIcon({ className = "toman-icon" }: { className?: string }) {
+          <div class="tab-panel" role="tabpanel" id="panel-react" aria-labelledby="tab-react" data-tab-panel="react" hidden><pre><code>export function TomanShortIcon({ className = "toman-icon" }: { className?: string }) {
   return (
     &lt;svg className={className} viewBox="0 0 128 128" fill="none" role="img" aria-label="Toman"&gt;
       &lt;path
         fillRule="evenodd"
         clipRule="evenodd"
         fill="currentColor"
-        d="M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z"
+        d="M50.15 40.38 67.4 36.24 61.47 51.85 44.22 55.99Z M74.3 34.59 91.55 30.45 85.62 46.05 68.37 50.19Z M18.33 75.62 118.0 51.7 109.67 73.63 10.0 97.55Z"
       /&gt;
     &lt;/svg&gt;
   );
 }</code></pre></div>
-
-          <div class="tab-panel" role="tabpanel" id="panel-img" aria-labelledby="tab-img" data-tab-panel="img" hidden><pre><code>&lt;img src="assets/toman-black.svg" width="24" height="24" alt="تومان"&gt;
-&lt;img src="assets/toman-white.svg" width="24" height="24" alt="تومان"&gt;</code></pre></div>
         </div>
 
         <div class="downloads-bar">
@@ -407,8 +518,8 @@
           </div>
           <div class="download-links">
             <a class="btn btn-secondary" href="assets/toman.svg" download>toman.svg</a>
-            <a class="btn btn-secondary" href="assets/toman-black.svg" download>toman-black.svg</a>
-            <a class="btn btn-secondary" href="assets/toman-white.svg" download>toman-white.svg</a>
+            <a class="btn btn-secondary" href="assets/toman-short.svg" download>toman-short.svg</a>
+            <a class="btn btn-secondary" href="assets/bit.svg" download>bit.svg</a>
             <a class="btn btn-primary" href="assets/toman-symbol-pack.zip" download>پکیج ZIP</a>
           </div>
         </div>
@@ -419,7 +530,7 @@
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">پرسش‌های متداول</span>
-          <h2>جزئیات واحد تومان و استاندارد IRT</h2>
+          <h2>جزئیات واحد تومان، نسخه کوتاه «ت» و «بیت»</h2>
         </div>
 
         <div class="faq-list">
@@ -428,12 +539,16 @@
             <p>واحد پول رسمی ایران ریال (IRR) است، اما در معاملات روزمره و فروشگاه‌های آنلاین از تومان استفاده می‌شود که برابر با ۱۰ ریال (۱ تومان = ۱۰ ریال، با حذف یک صفر از ریال) است و در نرم‌افزارها معمولاً با کد IRT شناخته می‌شود.</p>
           </article>
           <article class="faq-item">
-            <h3>چگونه از نماد تومان در CSS و HTML استفاده کنیم؟</h3>
-            <p>فایل <code>toman.svg</code> با ویژگی <code>fill="currentColor"</code> طراحی شده است؛ کافی است با کلاس <code>.toman-icon</code> اندازه آن را برابر با <code>1em</code> بگذارید تا هم‌تراز با متن و در حالت روشن و تیره به‌صورت خودکار تغییر رنگ دهد.</p>
+            <h3>چه زمانی از نماد کامل تومان و چه زمانی از نسخه کوتاه «ت» استفاده کنیم؟</h3>
+            <p>برای هدرها، فاکتورها و کارت‌های مالی که فضا کافی است نماد کامل <code>toman.svg</code> هویت متمایزتری دارد، و برای لیست محصولات، جداول شلوغ و متن‌های ۱۲–۱۶px نسخه کوتاه <code>toman-short.svg</code> («ت») سریع‌تر خوانده می‌شود.</p>
           </article>
           <article class="faq-item">
-            <h3>آیا استفاده تجاری و رایگان از این نماد مجاز است؟</h3>
-            <p>بله، این نماد تحت مجوز آزاد MIT منتشر شده و استفاده از آن در پروژه‌های شخصی، تجاری، فین‌تک و فروشگاهی کاملاً رایگان است.</p>
+            <h3>چگونه نمادها را مستقیماً از toman.kehiy.net در HTML/CSS بخوانیم؟</h3>
+            <p>فایل <code dir="ltr">https://toman.kehiy.net/toman.css</code> را لینک کنید و کلاس‌های <code>.toman-icon</code>، <code>.toman-short</code> یا <code>.bit-symbol</code> را روی تگ <code>&lt;i&gt;</code> یا <code>&lt;span&gt;</code> بگذارید تا همرنگ متن نمایش داده شوند.</p>
+          </article>
+          <article class="faq-item">
+            <h3>آیا استفاده تجاری و رایگان از این نمادها مجاز است؟</h3>
+            <p>بله، تمام نمادها (تومان، ت کوتاه و بیت) تحت مجوز آزاد MIT منتشر شده‌اند و استفاده از آن‌ها در پروژه‌های شخصی، تجاری، فین‌تک و فروشگاهی کاملاً رایگان است.</p>
           </article>
         </div>
       </div>
@@ -442,9 +557,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>نماد ارز تومان (IRT) · مجوز MIT · کیهان سپنتا</span>
+      <span>نماد ارز تومان (IRT) و بیت (BTC) · مجوز MIT · کیهان سپنتا</span>
       <div class="footer-links">
-        <a href="en/" hreflang="en">English</a>
+        <a href="en/" hreflang="en" lang="en">English</a>
         <a href="https://www.figma.com/design/TPxtIjLdkNApg1wFB7HgHt/Toman-Currency-Symbol--IRT-?node-id=0-1" target="_blank" rel="noopener">Figma</a>
         <a href="https://github.com/kehiy/toman" target="_blank" rel="noopener">GitHub</a>
         <a href="LICENSE">MIT License</a>

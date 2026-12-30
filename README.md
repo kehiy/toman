@@ -1,39 +1,53 @@
-# Toman Currency Symbol (IRT) · نماد ارز تومان
+# Toman (IRT), Short «ت» & Bit (BTC) Currency Symbols · نماد ارز تومان و بیت
 
 <p align="center">
-  <img src="assets/toman-black.svg" width="160" height="160" alt="Toman currency symbol">
+  <img src="assets/toman-black.svg" width="128" height="128" alt="Toman currency symbol">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/toman-short-black.svg" width="128" height="128" alt="Toman short symbol">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/bit-black.svg" width="128" height="128" alt="Bit Bitcoin symbol">
 </p>
 
-An open-source, monochrome geometric symbol for the **Iranian Toman** (`1 Toman = 10 IRR`, commonly denoted as **IRT**), designed for Persian and international designers and developers.
+An open-source, monochrome geometric symbol family for the **Iranian Toman** (`1 Toman = 10 IRR`, commonly denoted as **IRT**), a compact **Short Toman («ت»)** mark for small UIs, and a **Bit («بیت»)** symbol for **Bitcoin (BTC)**.
 
 - **Landing Page (FA):** https://toman.kehiy.net/
 - **Landing Page (EN):** https://toman.kehiy.net/en/
 - **Figma File:** https://www.figma.com/design/TPxtIjLdkNApg1wFB7HgHt/Toman-Currency-Symbol--IRT-?node-id=0-1
 
-## Assets
+## Direct HTML / CSS Embed (from `toman.kehiy.net`)
 
-- `assets/toman.svg` — Inline SVG using `fill="currentColor"` (`viewBox="0 0 128 128"`)
-- `assets/toman-black.svg` — `#0A0A0A` monochrome mark for light backgrounds
-- `assets/toman-white.svg` — `#FFFFFF` monochrome mark for dark backgrounds
-- `assets/toman-64.png`, `assets/toman-256.png`, `assets/toman-512.png` — Transparent PNG exports
-- `assets/toman-symbol-pack.zip` — Complete SVG + PNG download bundle
-
-## Quick Usage (HTML & CSS)
-
-```css
-.toman-icon {
-  display: inline-block;
-  width: 1em;
-  height: 1em;
-  vertical-align: -0.15em;
-  fill: currentColor;
-  flex-shrink: 0;
-}
-```
+### Option 1 — CSS Stylesheet (Recommended, inherits `currentColor`)
 
 ```html
-<span>250,000 <svg class="toman-icon" viewBox="0 0 128 128" aria-label="Toman">...</svg></span>
+<link rel="stylesheet" href="https://toman.kehiy.net/toman.css">
+
+<span>250,000 <i class="toman-icon" aria-label="Toman"></i></span>
+<span>250,000 <i class="toman-short" aria-label="Toman"></i></span>
+<span>0.0425 <i class="bit-symbol" aria-label="Bitcoin"></i></span>
 ```
+
+### Option 2 — Custom HTML Elements
+
+```html
+<script src="https://toman.kehiy.net/embed.js" defer></script>
+
+<span>250,000 <toman-symbol></toman-symbol></span>
+<span>250,000 <toman-short></toman-short></span>
+<span>0.0425 <bit-symbol></bit-symbol></span>
+```
+
+### Option 3 — Direct SVG URLs
+
+- `https://toman.kehiy.net/assets/toman-black.svg` / `toman-white.svg` / `toman.svg`
+- `https://toman.kehiy.net/assets/toman-short-black.svg` / `toman-short-white.svg` / `toman-short.svg`
+- `https://toman.kehiy.net/assets/bit-black.svg` / `bit-white.svg` / `bit.svg`
+
+## Assets
+
+- `assets/toman*.svg` & `toman-{64,256,512}.png` — Full **تومان** symbol
+- `assets/toman-short*.svg` & `toman-short-{64,256,512}.png` — Compact **ت** symbol
+- `assets/bit*.svg` & `bit-{64,256,512}.png` — **بیت** (Bitcoin) symbol
+- `assets/toman-symbol-pack.zip` — Complete SVG + PNG download bundle
 
 ## License
 

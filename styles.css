@@ -859,6 +859,80 @@ code {
   font-size: 0.9375rem;
 }
 
+/* Symbol Family Grid */
+.family-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.family-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.family-stage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  background-image: radial-gradient(#e5e5e5 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.family-scales {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--fg);
+}
+
+.family-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.family-actions .btn {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.cdn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cdn-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.25rem;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cdn-card code {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--fg);
+  word-break: break-all;
+}
+
 /* Footer */
 .site-footer {
   padding-block: 2.5rem;
@@ -888,7 +962,9 @@ code {
 @media (max-width: 900px) {
   .hero-grid,
   .guide-grid,
-  .examples-grid {
+  .examples-grid,
+  .family-grid,
+  .cdn-grid {
     grid-template-columns: 1fr;
   }
 

@@ -1,6 +1,18 @@
 (() => {
   "use strict";
 
+  const SYMBOL_PATHS = {
+    full: "M24.25 40.24 32.95 32.71 32.95 43.3 24.25 47.06Z M24.25 50.35 32.95 46.47 32.95 54.18 79.42 43.03 75.4 53.88 32.95 64.07 32.95 74.89 38.13 73.65 38.13 66.35 52.01 63.02 52.01 79.96 24.25 86.62 24.25 66.16 8.0 70.05 12.01 59.21 24.25 56.27Z M43.07 75.87 47.3 74.86 47.3 69.56 43.07 70.58Z M83.42 42.07 120.0 33.29 115.99 44.14 79.4 52.92Z M54.6 62.4 70.83 58.5 70.83 66.15 120.0 54.35 116.08 64.94 70.83 75.8 70.83 89.64 63.54 95.29 63.54 77.19 54.6 79.34Z M59.42 72.37 63.54 71.38 63.54 66.56 59.42 67.55Z",
+    short: "M50.15 40.38 67.4 36.24 61.47 51.85 44.22 55.99Z M74.3 34.59 91.55 30.45 85.62 46.05 68.37 50.19Z M18.33 75.62 118.0 51.7 109.67 73.63 10.0 97.55Z",
+    bit: "M47.58 32.97 90.77 23.62 84.29 37.42 41.1 46.77Z M20.18 63.78 118.0 42.6 107.82 64.26 10.0 85.44Z M43.83 90.68 66.78 85.71 60.34 99.41 37.39 104.38Z M72.1 84.47 87.28 81.18 80.8 94.98 65.62 98.27Z"
+  };
+
+  const SVG_SOURCE_IDS = {
+    full: "toman-svg-source",
+    short: "toman-short-svg-source",
+    bit: "bit-svg-source"
+  };
+
   async function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) {
       await navigator.clipboard.writeText(text);
@@ -31,9 +43,11 @@
   }
 
   function initCopySvg() {
-    const source = document.getElementById("toman-svg-source");
     document.querySelectorAll("[data-copy-svg]").forEach((btn) => {
       btn.addEventListener("click", async () => {
+        const key = btn.getAttribute("data-copy-svg") || "full";
+        const sourceId = SVG_SOURCE_IDS[key] || "toman-svg-source";
+        const source = document.getElementById(sourceId) || document.getElementById("toman-svg-source");
         if (!source) return;
         const markup = source.textContent.trim();
         try {
@@ -57,6 +71,23 @@
         if (!nextSurface) return;
         stage.setAttribute("data-surface", nextSurface);
         themeButtons.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute("aria-pressed", String(active));
+          b.classList.toggle("btn-primary", active);
+          b.classList.toggle("btn-ghost", !active);
+        });
+      });
+    });
+
+    const symbolButtons = document.querySelectorAll("[data-symbol-select]");
+    const stagePaths = stage.querySelectorAll("svg path");
+    symbolButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.getAttribute("data-symbol-select");
+        const d = key && SYMBOL_PATHS[key];
+        if (!d) return;
+        stagePaths.forEach((p) => p.setAttribute("d", d));
+        symbolButtons.forEach((b) => {
           const active = b === btn;
           b.setAttribute("aria-pressed", String(active));
           b.classList.toggle("btn-primary", active);
