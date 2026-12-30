@@ -512,6 +512,21 @@ html[lang="fa"] .eyebrow {
   font-size: 0.9375rem;
 }
 
+.hero-grid > *,
+.guide-grid > *,
+.examples-grid > * {
+  min-width: 0;
+}
+
+.diagram-box svg {
+  max-width: 100%;
+  height: auto;
+}
+
+code {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
 .diagram-box {
   margin-top: 1rem;
   padding: 1.5rem;
@@ -796,6 +811,8 @@ html[lang="fa"] .eyebrow {
 
 .tab-panel pre {
   margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .downloads-bar {
